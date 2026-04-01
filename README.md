@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Shubh Paliwal</h1>
-<h3 align="center">Software Developer | Flutter Developer | Problem Solver | Hackathon Winner</h3>
+<h3 align="center">Software Developer | React Native Developer | Problem Solver</h3>
 
 ---
 
@@ -7,7 +7,7 @@
 
 - 🎓 B.Tech CSE @ Acropolis Institute, Indore  
 - 🏆 Multiple Hackathon Winner (IITs, National Level)  
-- 📱 Flutter Developer (Building real-world scalable apps)  
+- 📱 React Native Developer (Building real-world scalable apps)  
 - 🧠 Strong interest in Problem Solving & System Design  
 - 🌐 Exploring AI-powered applications & backend systems  
 - 🎯 Goal: Become a high-impact Software Engineer  
@@ -16,10 +16,8 @@
 
 ## 💼 What I Do
 
-- 📱 Build **cross-platform mobile apps using Flutter**
-- ⚙️ Develop **backend systems (APIs, Supabase, Flask)**
-- 🤖 Integrate **AI into real-world applications**
-- 🧩 Solve **DSA problems (C++)**
+- 📱 Build **cross-platform mobile apps using React Native**
+- ⚙️ Develop **backend systems (APIs, Supabase, Firebase)**
 - 🛠️ Work on **end-to-end products (frontend + backend + AI)**
 
 ---
